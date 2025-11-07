@@ -30,6 +30,7 @@
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
 int x = 2;
+// here i will integrate an usart3 will be here
 /* USER CODE END PTD */
 
 /* Private define ------------------------------------------------------------*/
